@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-12-05T21:10:00+09:00",
+  "slot": "evening",
+  "headline": "上院公聴会の争点は「対中チップの抜け穴」——スコット委員長はルトニック商務長官の規制運用、Megaspeed社がエンティティリスト未登録の経緯を追及する構え。10月米雇用統計はまさかの大幅上振れ(+16.5万人、失業率4.1%)。",
+  "sections": [
+    {
+      "title": "🎯上院公聴会の争点は「対中チップの抜け穴」。10月雇用統計は大幅上振れ",
+      "body": "12月3日に開催された上院銀行委員会の公聴会「Protecting America's AI Advantage: Oversight of U.S. Export Controls」について、争点がより具体的に判明した。議事日程によれば、同公聴会はダークセン上院議員会館106号室で午前10時に開催され、フアン氏が唯一の証人として出席する予定だった。ティム・スコット委員長は、ルトニック商務長官が対中輸出規制の運用において高性能チップの対中流出を許す「抜け穴」を放置していたのではないかという点、およびMegaspeed社がなぜ商務省のエンティティリスト(禁輸対象リスト)に登録されなかったのかという経緯を追及する構えであることが分かった。ルトニック長官自身も12月10日に別途証言することに同意しているという。ウォーレン上院議員は、フアン氏の(一時)辞任は免罪符にはならず、国家安全保障を損なった経緯について与野党双方からの厳しい質問に答える責任があると主張していた。本レポート執筆時点では、公聴会で実際にどのような質疑が行われたかの報道はまだ確認できていない。なお、これまで報告してきなかった米10月分の雇用統計についても新たに確認できた。非農業部門雇用者数は前月比+16.5万人と、市場予想(+7.0万人)を大幅に上回る強い結果となり、失業率も4.1%(-0.1ポイント)に低下した。11月分の雇用統計については、本日時点ではまだ公表されていない可能性がある。",
+      "sources": [
+        { "title": "Full Committee Hearing: Protecting America's AI Advantage: Oversight of U.S. Export Controls - US Senate Committee on Banking", "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls" },
+        { "title": "Scott, Warren Press Huang for Testimony After Return to Nvidia - Bloomberg Law", "url": "https://news.bloomberglaw.com/bloomberg-government-news/scott-warren-press-huang-for-testimony-after-return-to-nvidia" }
+      ]
+    }
+  ],
+  "insight": "10月雇用統計の大幅上振れ(+16.5万人、失業率4.1%)は、これまで報告してきたFRBの12月利上げ観測をさらに補強する材料だ。労働市場が依然堅調である以上、FRBが利上げを継続する経済的な正当性は強まる。一方、エヌビディアを巡る上院公聴会の争点が「商務省による輸出規制の運用の甘さ」に移っている点は重要で、これはエヌビディア一社の問題ではなく、トランプ政権の対中半導体輸出政策そのものへの批判に発展していることを示す。ルトニック長官の12月10日の証言と合わせ、対中輸出規制の厳格化(ないし緩和の巻き戻し)に向けた政治的圧力が強まる可能性があり、エヌビディアの中国事業の先行きにとって無視できないリスク要因であり続ける。"
+}
