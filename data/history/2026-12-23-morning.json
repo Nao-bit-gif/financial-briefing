@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-12-23T07:10:00+09:00",
+  "slot": "morning",
+  "headline": "来年1月の新議会でウォーレン上院議員が銀行委員長に就任へ——エヌビディア追及が一段と強まる公算。イラン情勢は、ネタニヤフ氏が即時攻撃をアイゼンコット氏に求め拒否されていたことが判明、マールアラーゴ会談の読み筋に影響。",
+  "sections": [
+    {
+      "title": "🏛️ウォーレン氏、来年1月に上院銀行委員長へ——エヌビディア追及の主導権が交代",
+      "body": "これまで本セッションでは『11月の中間選挙で民主党が上下両院の支配権を奪還した』という事実を断片的に報告してきましたが、その具体的な影響の一つが判明しました。来年1月に新議会が召集されると、現在エヌビディア（ジェンセン・フアン氏、メガスピード事件）の追及で最も厳しい質問を浴びせてきたエリザベス・ウォーレン上院議員が、上院銀行委員会の委員長に就任する見通しです（民主党の院内幹事ステアリング委員長も兼務予定）。現委員長のティム・スコット氏（共和）は野党側に回ることになります。ウォーレン氏はすでに12月3日のフアンCEO公聴会で厳しく追及しており、委員長就任後はエヌビディア取締役会（ジョーンズ会長ら）への召喚権限も含め、調査の主導権が一段と強まる可能性があります。トランプ氏の暗号資産関連事業（14億ドル規模との報道）への調査にも意欲を示しており、エヌビディア以外の論点にも矛先が広がる展開が想定されます。",
+      "sources": [
+        { "title": "It's Elizabeth Warren's moment. What does she want to do with it? - Boston Globe", "url": "https://www.bostonglobe.com/2026/12/04/nation/its-elizabeth-warrens-moment-what-does-she-want-do-with-it/" },
+        { "title": "'Dead on Arrival': Elizabeth Warren To Chair Senate Banking Committee, Targeting Trump's $1.4B Crypto - IBTimes UK", "url": "https://ibtimes.co.uk/dead-arrival-elizabeth-warren-chair-senate-banking-committee-targeting-trumps-14b-crypto-1830637" }
+      ]
+    },
+    {
+      "title": "🇮🇱イラン情勢——ネタニヤフ氏の即時攻撃要求をアイゼンコット氏が拒否していたと判明、今回の会談の背景に",
+      "body": "トランプ・アイゼンコット会談（現地時間火曜）の正式な結果はまだ報じられていませんが、会談の背景を理解するうえで重要な過去の経緯が判明しました。11月、まだ首相の座にあったネタニヤフ氏は、イラン即時攻撃への同意をアイゼンコット氏（当時は野党指導者）に求めましたが、アイゼンコット氏は『現状の情報では緊急の攻撃を正当化できない』として拒否したと報じられています。イスラエル国防軍（IDF）側も、ブリーフィングで『差し迫った攻撃の必要性はないが、トランプ氏が米軍の攻撃を再開するならイスラエルも参加すべきだ』との見解を示したとされます。この経緯を踏まえると、アイゼンコット新首相は軍事的に慎重な姿勢を保ちつつも、トランプ氏が主導する形での対応には同調する可能性がある、という構図が見えてきます。マールアラーゴ会談の結果はまだ確認できておらず、本日夜の回で優先的に確認します。",
+      "sources": [
+        { "title": "Netanyahu sought Eisenkot's backing for immediate Iran strike, but was rebuffed - Ynetnews", "url": "https://www.ynetnews.com/article/bjorn09y7g" },
+        { "title": "In Netanyahu-Eisenkot briefing, IDF reportedly says no urgent need to strike Iran - Times of Israel", "url": "https://timesofisrael.com/in-netanyahu-eisenkot-briefing-idf-reportedly-says-no-urgent-need-to-strike-iran" }
+      ]
+    }
+  ],
+  "insight": "ウォーレン氏の銀行委員長就任は、エヌビディア問題が単発の公聴会で収束するのではなく、来年にかけて継続的な政治リスクであり続けることを意味します。同社株は個別の悪材料のたびに急落・急反発を繰り返しており、規制・司法リスクのヘッドラインドリブンな値動きが2027年も続く可能性が高いと見ます。一方イラン情勢については、アイゼンコット氏がこれまで一貫して『緊急性なし』との立場を取ってきた経緯から、トランプ氏との会談も即時の軍事行動再開よりは、年明け以降に向けた方針のすり合わせに終わる可能性があるとみています。ただし『トランプ氏が米攻撃を再開すればイスラエルも参加』というIDFの見解がある以上、トランプ氏側の判断が最大の変数である点は変わりません。本日朝時点でも、東京市場・NY市場・ドル円・原油の確定値は検索で確証を得られず、報告を見送ります。"
+}
