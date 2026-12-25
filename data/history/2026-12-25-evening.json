@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-12-25T21:10:00+09:00",
+  "slot": "evening",
+  "headline": "今朝の『未確認情報』が食い違う形で判明——トランプ氏『イスラエルはもう米軍事援助不要、ネタニヤフ氏と既に合意済み』と発言も、アイゼンコット氏は『会談で援助は議題に上らなかった』と否定。NY市場はクリスマス休場。",
+  "sections": [
+    {
+      "title": "🇮🇱🇺🇸対イスラエル軍事援助を巡りトランプ・アイゼンコット両者の説明が食い違う——『議題に上らなかった』とイスラエル側が否定",
+      "body": "今朝『トランプ氏側の説明のみで未確認』として報告した、米国の対イスラエル軍事援助終了を巡る発言について、続報が入りました。トランプ氏は会談後、『イスラエルはもはや米国の軍事援助を必要としないし、受け取るつもりもない』と明言し、さらに『この点は1年前にネタニヤフ前首相とすでに合意済みだった』と説明しています（今回新たに浮かび上がった、アイゼンコット氏発案ではなく『旧政権との既存合意』という文脈）。現行の軍事支援合意は2028年に期限を迎える予定で、トランプ氏はそれより前に終了するかどうかは明言していません。これに対しアイゼンコット首相側は、『トランプ氏との会談では軍事援助は議題に上らなかった』と述べ、トランプ氏の説明を事実上否定しました。さらにアイゼンコット氏は『2027年の急な援助打ち切りは深刻な問題を生む』とも警告しており、イスラエル国防軍（IDF）は来年度予算を『援助継続』を前提に策定していたことも明らかになっています。両者の説明は真っ向から食い違っており、正式な政府間の合意文書は確認できていません。",
+      "sources": [
+        { "title": "Eisenkot says abrupt end to US military aid would create 'serious problem' - Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-abrupt-end-to-us-military-aid-would-create-serious-problem/" },
+        { "title": "Eisenkot: US military aid to Israel not discussed at meeting with Trump - Report.az", "url": "https://report.az/en/amp/other-countries/eisenkot-us-military-aid-to-israel-was-not-discussed-at-meeting-with-trump" },
+        { "title": "'Best Friend of Israel': Eisenkot Praises Trump as US President Says Israel No Longer Needs US Military Aid - IBTimes UK", "url": "https://www.ibtimes.co.uk/best-friend-israel-eisenkot-praises-trump-us-president-says-israel-no-longer-needs-us-military-1840545" }
+      ]
+    },
+    {
+      "title": "📈補足：エヌビディア株、10月高値から約50%下落ののち11月に31.5%急騰——FRB利上げ観測と連動",
+      "body": "FRBウォーシュ議長の金融政策とエヌビディア株の連動性について、具体的な値動きが判明しました。エヌビディア株は10月6日の高値から約50%下落し、11月20日に125.53ドル前後で底打ちした後、1日で31.5%急騰する場面があったと報じられています。市場の利上げ観測もこの値動きと連動して上下しており、再び『今後2回以上の追加利上げ』を織り込む場面があったとされます。ウォーシュ議長は『フォワードガイダンス（将来の金融政策方針の事前説明）を減らす』方針を掲げており、エヌビディア株の乱高下が市場指標に重きを置くFRBの運営方針そのものを試す展開になっているとの指摘もあります。",
+      "sources": [
+        { "title": "Kevin Warsh faces a market that changes its mind with Nvidia - Crypto Briefing", "url": "https://cryptobriefing.com/kevin-warsh-nvidia-swings-rate-hike-bets/" }
+      ]
+    }
+  ],
+  "insight": "トランプ・アイゼンコット両者の説明の食い違いは、単なる情報の空白ではなく、実質的な対立の表面化とみるべきです。トランプ氏が『ネタニヤフ氏と既に合意済み』と過去の合意を持ち出した点は、新政権発足早々にアイゼンコット氏を既成事実で縛ろうとする意図とも読め、対するアイゼンコット氏の『議題に上らなかった』という否定は、新政権がこの既成事実化に抵抗している構図を示唆します。IDFが来年度予算を『援助継続』前提で組んでいる以上、実際に援助が打ち切られれば防衛関連の支出・調達計画に影響が及び、ひいては地政学リスク対応能力にも波及し得ます。一方エヌビディア株の値動き（50%下落→31.5%急騰）は、FRBの金融政策観測と連動する形で振れ幅が極めて大きくなっていることを改めて示しており、2027年入り後も同様の乱高下が続く可能性を念頭に置くべきです。本日はクリスマス休暇でNY市場が休場のため、市場の確定値更新はありません。東京市場・ドル円・原油についても本日分の確証は得られませんでした。"
+}
